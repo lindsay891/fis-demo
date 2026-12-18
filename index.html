@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opportunity: Northgate Community Bank | Sales</title>
+<style>
+:root{--blue:#0176d3;--blue-d:#014486;--ink:#181818;--muted:#5c5c5c;--line:#e5e5e5;--bg:#f3f3f3;--band:#b0c4df;--green:#2e844a;--green-bg:#cdefc4;--orange:#ff5d2d;--violet:#5b3cc4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0 0 auto 0;height:220px;background:var(--band);z-index:-1}
+button{font:inherit;cursor:pointer}
+.top{background:#fff;height:50px;display:flex;align-items:center;padding:0 14px;gap:12px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--blue-d);font-size:16px;min-width:180px}
+.brand i{width:30px;height:30px;border-radius:6px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800}
+.search{flex:1;display:flex;justify-content:center}
+.search input{width:min(560px,100%);height:32px;border:1px solid #c9c9c9;border-radius:4px;padding:0 12px 0 34px;font:inherit;font-size:14px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23747474' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") 10px center no-repeat}
+.icons{display:flex;gap:6px;align-items:center}
+.ib{width:32px;height:32px;border-radius:50%;border:0;background:transparent;color:#747474;display:grid;place-items:center;font-size:16px}
+.ib:hover{background:#f3f3f3}
+.av{width:30px;height:30px;border-radius:50%;background:#706e6b;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+nav{background:#fff;height:40px;display:flex;align-items:stretch;padding:0 14px;border-bottom:3px solid var(--blue);box-shadow:0 2px 2px rgba(0,0,0,.08)}
+.waffle{display:grid;grid-template-columns:repeat(3,4px);gap:3px;align-content:center;padding:0 12px 0 2px}
+.waffle span{width:4px;height:4px;border-radius:50%;background:#747474}
+.app{font-weight:700;font-size:17px;display:flex;align-items:center;padding-right:16px;border-right:1px solid var(--line);margin-right:4px}
+nav button{border:0;background:none;padding:0 14px;color:var(--ink);font-size:14px;border-bottom:3px solid transparent;margin-bottom:-3px;white-space:nowrap}
+nav button.on{border-bottom-color:var(--blue);font-weight:700;background:#f3f6fb}
+nav button:hover{background:#f3f3f3}
+.tabs{display:flex;overflow-x:auto}
+main{padding:12px;max-width:1500px;margin:0 auto}
+.card{background:#fff;border:1px solid #dddbda;border-radius:4px;box-shadow:0 2px 2px rgba(0,0,0,.1);margin-bottom:12px}
+.card-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.card-h h3{margin:0;font-size:15px}
+.card-b{padding:12px 16px}
+.ic{width:32px;height:32px;border-radius:4px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;flex:none}
+.ic.opp{background:var(--orange)} .ic.y{background:var(--violet)} .ic.acc{background:#5867e8} .ic.task{background:#3ba755} .ic.ev{background:#cb65ff}
+.rh{padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rh .lbl{font-size:13px;color:var(--muted)}
+.rh h1{margin:0;font-size:20px}
+.acts{margin-left:auto;display:flex;gap:0}
+.sbtn{border:1px solid #c9c9c9;background:#fff;color:var(--blue);padding:6px 14px;font-size:13px}
+.sbtn:first-child{border-radius:4px 0 0 4px}.sbtn:last-child{border-radius:0 4px 4px 0}.sbtn+.sbtn{border-left:0}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 24px;padding:0 16px 14px}
+.hl div span{display:block;font-size:12px;color:var(--muted)}
+.hl div b{font-weight:400;font-size:15px}
+.path{display:flex;align-items:center;gap:10px;padding:12px 16px}
+.chev{display:flex;flex:1;overflow-x:auto}
+.chev div{flex:1;min-width:110px;text-align:center;font-size:13px;padding:8px 6px;background:#ecebea;color:var(--ink);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%);margin-right:-6px}
+.chev div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);border-radius:16px 0 0 16px}
+.chev div.done{background:var(--green-bg);color:var(--green)}
+.chev div.cur{background:var(--blue-d);color:#fff;font-weight:700}
+.pbtn{background:var(--blue);color:#fff;border:0;border-radius:4px;padding:7px 14px;font-size:13px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:12px;align-items:start}
+.subt{display:flex;border-bottom:1px solid var(--line);padding:0 16px}
+.subt button{border:0;background:none;padding:12px 12px;font-size:14px;border-bottom:3px solid transparent;color:var(--ink)}
+.subt button.on{border-bottom-color:var(--blue);font-weight:700}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.fields div{padding:8px 0;border-bottom:1px solid var(--line)}
+.fields span{display:block;font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--muted);font-weight:400;padding:8px;background:#fafaf9;border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.3px}
+td{padding:9px 8px;border-bottom:1px solid var(--line)}
+a.l{color:var(--blue);text-decoration:none;cursor:pointer}a.l:hover{text-decoration:underline}
+.tl div{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tl small{display:block;color:var(--muted);font-size:12px}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:12px;background:#ecebea}
+.badge.g{background:var(--green-bg);color:#194e31}
+.hidden{display:none!important}
+/* Yoodli Enablement */
+.yh{display:flex;align-items:center;gap:12px;padding:14px 16px;flex-wrap:wrap}
+.yh h1{margin:0;font-size:20px}
+.yh .lbl{font-size:13px;color:var(--muted)}
+.grp{display:flex;flex-wrap:wrap;gap:0;padding:0 16px 14px}
+.grp button{border:1px solid #c9c9c9;background:#fff;color:var(--blue);padding:7px 14px;font-size:13px;margin-left:-1px}
+.grp button:first-child{border-radius:4px 0 0 4px;margin-left:0}.grp button:last-child{border-radius:0 4px 4px 0}
+.grp button.on{background:var(--blue);color:#fff;border-color:var(--blue);position:relative;z-index:1}
+.grp .sep{width:12px}
+.grp .sep + button{border-radius:4px}
+.ylayout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:12px;align-items:start}
+.step{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.step:last-child{border-bottom:0}
+.num{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:#ecebea;flex:none}
+.step.on .num{background:var(--blue);color:#fff}
+.step b{display:block;font-size:14px}.step small{color:var(--muted);font-size:12px}
+.frame{height:min(70vh,740px);min-height:460px;position:relative;background:#fafaf9;border-top:1px solid var(--line)}
+.frame iframe{width:100%;height:100%;border:0;background:#fff}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--muted)}
+.ph div{max-width:520px}
+.fbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:rgba(8,7,7,.6);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.mbox{background:#fff;border-radius:4px;width:min(620px,100%);overflow:hidden}
+.mbox h2{margin:0;padding:16px;font-size:18px;text-align:center;border-bottom:1px solid var(--line)}
+.mbody{padding:16px}
+.mbody label{display:block;font-size:12px;color:var(--muted);margin-top:10px}
+.mbody input{width:100%;height:32px;border:1px solid #c9c9c9;border-radius:4px;padding:0 10px;font:inherit;font-size:14px;margin-top:4px}
+.mfoot{background:#f3f3f3;padding:10px 16px;display:flex;justify-content:flex-end;gap:8px;border-top:1px solid var(--line)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:6px 0 20px}
+footer a{color:var(--blue);cursor:pointer}
+@media(max-width:1000px){.cols,.ylayout{grid-template-columns:1fr}.brand{min-width:0}}
+@media(max-width:600px){.fields{grid-template-columns:1fr}.search{display:none}.app{display:none}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand"><i>P</i>Pipeline</div>
+  <div class="search"><input placeholder="Search..."></div>
+  <div class="icons">
+    <button class="ib" title="Favorites">★</button>
+    <button class="ib" title="Add">＋</button>
+    <button class="ib" title="Help">?</button>
+    <button class="ib" title="Yoodli links" onclick="openSettings()">⚙</button>
+    <button class="ib" title="Notifications">🔔</button>
+    <div class="av">DS</div>
+  </div>
+</div>
+<nav>
+  <div class="waffle"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="app">Sales</div>
+  <div class="tabs">
+    <button data-v="home" onclick="show('home')">Home</button>
+    <button data-v="opps" onclick="show('opps')">Opportunities</button>
+    <button data-v="rec" onclick="show('rec')">Northgate Community Bank…</button>
+    <button data-v="yoodli" onclick="show('yoodli')">Yoodli Enablement</button>
+    <button data-v="x" onclick="show('opps')">Accounts</button>
+    <button data-v="x" onclick="show('opps')">Contacts</button>
+    <button data-v="x" onclick="show('opps')">Reports</button>
+  </div>
+</nav>
+<main>
+  <section id="v-home"></section>
+  <section id="v-opps" class="hidden"></section>
+  <section id="v-rec" class="hidden"></section>
+  <section id="v-yoodli" class="hidden"></section>
+</main>
+<footer>Sample org for a Yoodli demo · fictional data · <a onclick="init()">Reset demo</a></footer>
+
+<div id="settings" class="modal hidden">
+  <div class="mbox">
+    <h2>Yoodli links</h2>
+    <div class="mbody">
+      <div style="font-size:13px;color:var(--muted)">Paste the Yoodli embed code (the whole &lt;iframe&gt; snippet) or just its link. Steps 1 to 3 use the program embed unless you give them their own. Codes clear on refresh. Embeds only load when this page is hosted on a domain that's on the org's web embed allowed list, and you're signed in to Yoodli in this browser.</div>
+      <label>Program: SKO Reinforcement</label><input id="u-program" placeholder="Paste embed code or link">
+      <label>Step 1 · Learn: AI Tutor</label><input id="u-tutor" placeholder="Optional · uses the program embed if blank">
+      <label>Step 2 · Practice: ride-along</label><input id="u-ride" placeholder="Optional · uses the program embed if blank">
+      <label>Step 3 · Prove: certification</label><input id="u-cert" placeholder="Optional · uses the program embed if blank">
+      <label>Always on · Practice any presentation (bring your own demo)</label><input id="u-byod" placeholder="Paste embed code or link">
+    </div>
+    <div class="mfoot"><button class="sbtn" style="border-radius:4px" onclick="closeSettings()">Cancel</button><button class="pbtn" onclick="saveSettings()">Save</button></div>
+  </div>
+</div>
+
+<script>
+/* All data is fictional */
+const OPP={name:"Northgate Community Bank — Total Issuing",account:"Northgate Community Bank",amount:"—",close:"3/31/2027",owner:"Demo Seller",
+ stages:["Qualify","Discovery","Value Presentation","Proposal","Negotiation","Closed"],stage:2,
+ type:"New Business",product:"FIS Total Issuing Solutions",next:"Value story presentation with Dana Whitfield · Thu 10:00 AM",source:"Existing relationship"};
+const CONTACTS=[["Dana Whitfield","Head of Cards and Payments","Decision Maker","(555) 014-2271"],["Marcus Lee","Chief Information Officer","Technical Approver","(555) 014-2290"],["Priya Raman","Director, Fraud Strategy","Influencer","(555) 014-2302"]];
+const OPPS=[["Northgate Community Bank — Total Issuing","Northgate Community Bank","Value Presentation","3/31/2027",1],["Bayline Credit Union — Digital Banking","Bayline Credit Union","Discovery","4/15/2027"],["Westmark Trust — Core Modernization","Westmark Trust","Proposal","2/27/2027"],["Cedar Valley Bank — Debit Processing","Cedar Valley Bank","Qualify","6/30/2027"]];
+const ACT=[["ev","Value story presentation with Dana Whitfield","Thu 10:00 AM · Upcoming"],["task","Send recap and agenda to Dana and Priya","Due Wed"],["ev","Discovery call: commercial card growth, last conversion ran long","Dec 9, 2026"],["task","Build Total Issuing demo in Coast","Completed Dec 12, 2026"]];
+const STEPS=[["program","My program","SKO Reinforcement: Value Story Certification"],["tutor","Learn: AI Tutor","Value story, value selling, storytelling"],["ride","Practice: ride-along","Present your Coast demo with a coach"],["cert","Prove: certification","Same presentation, no coach"]];
+let S; const URLS={program:"https://app.yoodli.ai/api/web_embed/program?orgId=gvyarSy6At8eLcySejgmCj&programId=pehmSFoTiKCChvaKMTA2Ao",tutor:"",ride:"",cert:"",byod:""};
+const ALLOW="camera *; microphone *; display-capture; clipboard-read; clipboard-write; fullscreen";
+function srcOf(v){v=(v||"").trim();const m=v.match(/src\s*=\s*["']([^"']+)["']/i);return (m?m[1]:v).replace(/&amp;/g,"&")}
+function urlFor(k){return URLS[k]||(["tutor","ride","cert"].includes(k)?URLS.program:"")}
+const $=id=>document.getElementById(id);
+function init(){S={view:"home",sub:"details",y:"program"};$("settings").classList.add("hidden");show("home")}
+function show(v){S.view=v;["home","opps","rec","yoodli"].forEach(x=>$("v-"+x).classList.toggle("hidden",x!==v));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));render()}
+function sub(t){S.sub=t;render()}
+function pick(k){S.y=k;render()}
+function openSettings(){for(const k in URLS)$("u-"+k).value=URLS[k];$("settings").classList.remove("hidden")}
+function closeSettings(){$("settings").classList.add("hidden")}
+function saveSettings(){for(const k in URLS)URLS[k]=srcOf($("u-"+k).value);closeSettings();render()}
+function openNew(){const u=urlFor(S.y);if(u)window.open(u,"_blank","noopener")}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
+function render(){
+ $("v-home").innerHTML=`<div class="cols"><div>
+  <div class="card"><div class="card-h"><div class="ic opp">O</div><h3>My Open Opportunities</h3></div><div class="card-b" style="overflow-x:auto"><table><tr><th>Opportunity Name</th><th>Stage</th><th>Close Date</th></tr>
+  ${OPPS.map(o=>`<tr><td>${o[4]?`<a class="l" onclick="show('rec')">${o[0]}</a>`:o[0]}</td><td>${o[2]}</td><td>${o[3]}</td></tr>`).join("")}</table></div></div></div>
+  <div><div class="card"><div class="card-h"><div class="ic ev">E</div><h3>Today's Events</h3></div><div class="card-b tl">
+   <div><div><b>Value story presentation · Northgate</b><small>Thu 10:00 AM · Dana Whitfield</small></div></div>
+   <div><div><b>Bayline discovery follow-up</b><small>Fri 2:00 PM</small></div></div></div></div>
+  <div class="card"><div class="card-h"><div class="ic y">Y</div><h3>Yoodli Enablement</h3></div><div class="card-b">
+   <div style="font-size:14px;margin-bottom:10px">1 assigned program · Practice any presentation is always available</div>
+   <button class="pbtn" onclick="show('yoodli')">Open Yoodli Enablement</button></div></div></div></div>`;
+ $("v-opps").innerHTML=`<div class="card"><div class="card-h"><div class="ic opp">O</div><div><div style="font-size:12px;color:var(--muted)">Opportunities</div><h3>My Opportunities</h3></div></div><div class="card-b" style="overflow-x:auto"><table><tr><th>Opportunity Name</th><th>Account Name</th><th>Stage</th><th>Close Date</th><th>Owner</th></tr>
+  ${OPPS.map(o=>`<tr><td>${o[4]?`<a class="l" onclick="show('rec')">${o[0]}</a>`:o[0]}</td><td><a class="l">${o[1]}</a></td><td>${o[2]}</td><td>${o[3]}</td><td>Demo Seller</td></tr>`).join("")}</table></div></div>`;
+ $("v-rec").innerHTML=`<div class="card"><div class="rh"><div class="ic opp">O</div><div><div class="lbl">Opportunity</div><h1>${OPP.name}</h1></div>
+   <div class="acts"><button class="sbtn">Follow</button><button class="sbtn">New Event</button><button class="sbtn">Edit</button><button class="sbtn">▾</button></div></div>
+   <div class="hl"><div><span>Account Name</span><b><a class="l">${OPP.account}</a></b></div><div><span>Close Date</span><b>${OPP.close}</b></div><div><span>Stage</span><b>${OPP.stages[OPP.stage]}</b></div><div><span>Opportunity Owner</span><b><a class="l">${OPP.owner}</a></b></div></div></div>
+  <div class="card"><div class="path"><div class="chev">${OPP.stages.map((s,i)=>`<div class="${i<OPP.stage?"done":i===OPP.stage?"cur":""}">${i<OPP.stage?"✓ ":""}${s}</div>`).join("")}</div><button class="pbtn">Mark Stage as Complete</button></div></div>
+  <div class="cols"><div class="card"><div class="subt"><button class="${S.sub==="details"?"on":""}" onclick="sub('details')">Details</button><button class="${S.sub==="related"?"on":""}" onclick="sub('related')">Related</button></div><div class="card-b">
+   ${S.sub==="details"?`<div class="fields">
+    <div><span>Opportunity Name</span>${OPP.name}</div><div><span>Opportunity Owner</span><a class="l">${OPP.owner}</a></div>
+    <div><span>Account Name</span><a class="l">${OPP.account}</a></div><div><span>Close Date</span>${OPP.close}</div>
+    <div><span>Type</span>${OPP.type}</div><div><span>Stage</span>${OPP.stages[OPP.stage]}</div>
+    <div><span>Product Interest</span>${OPP.product}</div><div><span>Lead Source</span>${OPP.source}</div>
+    <div style="grid-column:1/-1"><span>Next Step</span>${OPP.next}</div></div>`:
+   `<div style="font-weight:700;margin-bottom:6px">Contact Roles (3)</div><div style="overflow-x:auto"><table><tr><th>Name</th><th>Title</th><th>Role</th><th>Phone</th></tr>${CONTACTS.map(c=>`<tr><td><a class="l">${c[0]}</a></td><td>${c[1]}</td><td>${c[2]}</td><td>${c[3]}</td></tr>`).join("")}</table></div>`}
+  </div></div>
+  <div class="card"><div class="card-h"><h3>Activity</h3></div><div class="card-b tl">${ACT.map(a=>`<div><div class="ic ${a[0]}" style="width:24px;height:24px;font-size:11px">${a[0]==="ev"?"E":"T"}</div><div><b style="font-weight:400">${a[1]}</b><small>${a[2]}</small></div></div>`).join("")}</div></div></div>`;
+ const k=S.y,u=urlFor(k),all=[...STEPS,["byod","Practice any presentation","Bring your own demo, choose your buyer"]],cur=all.find(s=>s[0]===k);
+ $("v-yoodli").innerHTML=`<div class="card"><div class="yh"><div class="ic y">Y</div><div><div class="lbl">Yoodli AI Training</div><h1>Yoodli Enablement</h1></div><span class="badge g" style="margin-left:auto">Embedded with Yoodli web embed</span></div>
+   <div class="grp">${STEPS.map(s=>`<button class="${k===s[0]?"on":""}" onclick="pick('${s[0]}')">${s[1]}</button>`).join("")}<span class="sep"></span><button class="${k==="byod"?"on":""}" onclick="pick('byod')">Practice any presentation</button></div></div>
+  <div class="ylayout"><div class="card"><div class="card-h"><h3>Assigned to you</h3></div><div class="card-b">
+    <div style="font-size:13px;color:var(--muted);margin-bottom:4px">SKO Reinforcement: Value Story Certification · due 1/31/2027</div>
+    ${STEPS.slice(1).map((s,i)=>`<div class="step ${k===s[0]?"on":""}" onclick="pick('${s[0]}')"><div class="num">${i+1}</div><div><b>${s[1]}</b><small>${s[2]}</small></div></div>`).join("")}
+    <div style="font-weight:700;font-size:14px;margin:14px 0 4px">Always available</div>
+    <div class="step ${k==="byod"?"on":""}" onclick="pick('byod')"><div class="num">★</div><div><b>Practice any presentation</b><small>Bring your Coast demo, pick your buyer and difficulty</small></div></div>
+  </div></div>
+  <div class="card"><div class="card-h"><h3>${cur[1]}</h3><span style="color:var(--muted);font-size:13px">${cur[2]}</span></div>
+   <div class="frame">${u?`<iframe src="${esc(u)}" allow="${ALLOW}"></iframe>`:`<div class="ph"><div><div class="ic y" style="width:44px;height:44px;margin:0 auto 10px;font-size:20px">Y</div><b style="color:var(--ink)">${cur[1]}</b><p>Paste the Yoodli embed code with the ⚙ icon in the top bar and it loads right here.</p></div></div>`}</div>
+   <div class="fbar"><span>Powered by Yoodli</span><button class="sbtn" style="border-radius:4px" onclick="openNew()" ${u?"":"disabled"}>Open in new tab</button></div></div></div>`;
+}
+init();
+</script>
+</body>
+</html>
